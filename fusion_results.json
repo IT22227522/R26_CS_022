@@ -1,0 +1,42 @@
+{
+  "best_T": 0.75,
+  "A_norm": 0.8364,
+  "strategies": [
+    {
+      "strategy": "RF alone",
+      "precision": 0.3737,
+      "recall": 0.1704,
+      "f1": 0.2341
+    },
+    {
+      "strategy": "IF alone",
+      "precision": 0.4537,
+      "recall": 0.2666,
+      "f1": 0.3359
+    },
+    {
+      "strategy": "Naive fusion",
+      "precision": 0.5071,
+      "recall": 0.2523,
+      "f1": 0.337
+    },
+    {
+      "strategy": "Hybrid IDS",
+      "precision": 0.4485,
+      "recall": 0.2834,
+      "f1": 0.3473
+    }
+  ],
+  "hybrid_verdicts": {
+    "known_attack": 152669,
+    "unknown_anomaly": 1583632,
+    "benign": 7888847
+  },
+  "known_types": {
+    "BruteForce": 30979,
+    "DoS": 112973,
+    "WebAttack": 8716,
+    "PortScan": 1
+  },
+  "rows_2018": 9625148
+}
